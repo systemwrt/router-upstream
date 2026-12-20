@@ -1,0 +1,25 @@
+{
+  "name": "hostapd-2.12.2",
+  "status": "pending-verification",
+  "upstream": "https://w1.fi/hostapd/",
+  "source_type": "archive",
+  "revision": "2.12.2",
+  "archive": "hostapd-2.12.2.tar.gz",
+  "sha256": "f5288647328d761c618929a5b3f012ab534bbaaff597975f4f53332126e31f44",
+  "license": "BSD-3-Clause",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://w1.fi/releases/hostapd-2.12.2.tar.gz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://w1.fi/releases/hostapd-2.12.2.tar.gz.asc",
+      "Detached OpenPGP signature verified: good signature from Jouni Malinen <j@w1.fi>, fingerprint EC4AA0A991A5F2464582D52D2B6EF432EFC895FA (key via keyserver.ubuntu.com)"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over archive",
+      "signer": "EC4AA0A991A5F2464582D52D2B6EF432EFC895FA"
+    }
+  }
+}

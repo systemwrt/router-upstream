@@ -1,0 +1,27 @@
+{
+  "name": "systemd-263",
+  "status": "pending-verification",
+  "upstream": "https://github.com/systemd/systemd",
+  "source_type": "git",
+  "revision": "43cffb16c8aa4da3a4511c8636e3ec925fab15c3",
+  "archive": "systemd-263.tar.gz",
+  "sha256": "0749f85aab882f95d0125077682276e4b3553af9e818ac10a8e16844f46c6851",
+  "license": "LGPL-2.1-or-later",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://github.com/systemd/systemd/archive/refs/tags/v263.tar.gz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://github.com/systemd/systemd/releases/tag/v263",
+      "Annotated tag v263 object c01fc432079fd11d80c7bc1f942dcb833db37fbb points to commit 43cffb16c8aa4da3a4511c8636e3ec925fab15c3 (git ls-remote)",
+      "Tag signature verified by GitHub (verification.verified=true, reason=valid); signer key fingerprint AC24AAC7DDC420F18ECA6B91286BF7EFCD77241E (Luca Boccassi)",
+      "No signed release tarball is published for v263; archive is the GitHub tag archive of the signed tag"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP signed annotated git tag (verified by GitHub)",
+      "signer": "AC24AAC7DDC420F18ECA6B91286BF7EFCD77241E"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "jool-4.1.15",
+  "status": "pending-verification",
+  "upstream": "https://github.com/NICMx/Jool",
+  "source_type": "archive",
+  "revision": "4.1.15",
+  "archive": "jool-4.1.15.tar.gz",
+  "sha256": "51604bcf6a9f7fbb9080876102d05da01dc91d8c73cd5828fd73d5895643f8cd",
+  "license": "GPL-2.0-only",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://github.com/NICMx/Jool/releases/download/v4.1.15/jool-4.1.15.tar.gz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://github.com/NICMx/Jool/releases/download/v4.1.15/jool-4.1.15.tar.gz.asc",
+      "Detached OpenPGP signature verified: good signature from Alberto Leiva Popper <ydahhrk@gmail.com>, fingerprint 8F9ABC7EF3BA565F9DF1578C72160FD57B242967 (key via keyserver.ubuntu.com); note the signing key expired 2021-03-31, before the 2026-01-27 signature date"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over archive",
+      "signer": "8F9ABC7EF3BA565F9DF1578C72160FD57B242967"
+    }
+  }
+}
