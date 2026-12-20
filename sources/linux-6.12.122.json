@@ -1,6 +1,6 @@
 {
   "name": "linux-6.12.122",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://www.kernel.org/pub/linux/kernel/v6.x/",
   "source_type": "archive",
   "revision": "6.12.122",
