@@ -1,6 +1,6 @@
 {
   "name": "systemd-263",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://github.com/systemd/systemd",
   "source_type": "git",
   "revision": "43cffb16c8aa4da3a4511c8636e3ec925fab15c3",

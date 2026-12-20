@@ -1,6 +1,6 @@
 {
   "name": "kea-3.0.5",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://www.isc.org/kea/",
   "source_type": "archive",
   "revision": "3.0.5",

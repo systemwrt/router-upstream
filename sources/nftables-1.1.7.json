@@ -1,6 +1,6 @@
 {
   "name": "nftables-1.1.7",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://www.netfilter.org/projects/nftables/",
   "source_type": "archive",
   "revision": "1.1.7",

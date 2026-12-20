@@ -1,6 +1,6 @@
 {
   "name": "jool-4.1.15",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://github.com/NICMx/Jool",
   "source_type": "archive",
   "revision": "4.1.15",
