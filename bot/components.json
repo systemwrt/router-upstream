@@ -1,0 +1,176 @@
+{
+    "components": [
+        {
+            "archive_template": "linux-{version}.tar.xz",
+            "archive_url_template": "https://www.kernel.org/pub/linux/kernel/v6.x/linux-{version}.tar.xz",
+            "component": "linux",
+            "discovery": {
+                "allowed_hosts": [
+                    "www.kernel.org"
+                ],
+                "pattern": "linux-(6\\.12\\.\\d+)\\.tar\\.xz",
+                "type": "directory-listing",
+                "url": "https://www.kernel.org/pub/linux/kernel/v6.x/"
+            },
+            "license": "GPL-2.0-only WITH Linux-syscall-note",
+            "name_template": "linux-{version}",
+            "record_prefix": "linux-",
+            "source_type": "archive",
+            "upstream": "https://www.kernel.org/pub/linux/kernel/v6.x/",
+            "version_series": "6.12"
+        },
+        {
+            "archive_template": "systemd-{version}.tar.gz",
+            "archive_url_template": "https://github.com/systemd/systemd/archive/refs/tags/v{version}.tar.gz",
+            "component": "systemd",
+            "discovery": {
+                "allowed_hosts": [
+                    "api.github.com"
+                ],
+                "pattern": "^v(\\d+)$",
+                "type": "github-latest-release",
+                "url": "https://api.github.com/repos/systemd/systemd/releases/latest"
+            },
+            "license": "LGPL-2.1-or-later",
+            "name_template": "systemd-{version}",
+            "record_prefix": "systemd-",
+            "source_type": "git",
+            "upstream": "https://github.com/systemd/systemd"
+        },
+        {
+            "archive_template": "hostapd-{version}.tar.gz",
+            "archive_url_template": "https://w1.fi/releases/hostapd-{version}.tar.gz",
+            "component": "hostapd",
+            "discovery": {
+                "allowed_hosts": [
+                    "w1.fi"
+                ],
+                "pattern": "hostapd-(\\d+\\.\\d+\\.\\d+)\\.tar\\.gz",
+                "type": "directory-listing",
+                "url": "https://w1.fi/releases/"
+            },
+            "license": "BSD-3-Clause",
+            "name_template": "hostapd-{version}",
+            "record_prefix": "hostapd-",
+            "source_type": "archive",
+            "upstream": "https://w1.fi/hostapd/"
+        },
+        {
+            "archive_template": "kea-{version}.tar.xz",
+            "archive_url_template": "https://downloads.isc.org/isc/kea/{version}/kea-{version}.tar.xz",
+            "component": "kea",
+            "discovery": {
+                "allowed_hosts": [
+                    "downloads.isc.org"
+                ],
+                "pattern": "href=\"(3\\.0\\.\\d+)/\"",
+                "type": "directory-listing",
+                "url": "https://downloads.isc.org/isc/kea/"
+            },
+            "license": "MPL-2.0",
+            "name_template": "kea-{version}",
+            "record_prefix": "kea-",
+            "source_type": "archive",
+            "upstream": "https://www.isc.org/kea/",
+            "version_series": "3.0"
+        },
+        {
+            "archive_template": "unbound-{version}.tar.gz",
+            "archive_url_template": "https://nlnetlabs.nl/downloads/unbound/unbound-{version}.tar.gz",
+            "component": "unbound",
+            "discovery": {
+                "allowed_hosts": [
+                    "nlnetlabs.nl"
+                ],
+                "pattern": "unbound-(\\d+\\.\\d+\\.\\d+)\\.tar\\.gz",
+                "type": "directory-listing",
+                "url": "https://nlnetlabs.nl/downloads/unbound/"
+            },
+            "license": "BSD-3-Clause",
+            "name_template": "unbound-{version}",
+            "record_prefix": "unbound-",
+            "source_type": "archive",
+            "upstream": "https://nlnetlabs.nl/projects/unbound/"
+        },
+        {
+            "archive_template": "nftables-{version}.tar.xz",
+            "archive_url_template": "https://www.netfilter.org/pub/nftables/nftables-{version}.tar.xz",
+            "component": "nftables",
+            "discovery": {
+                "allowed_hosts": [
+                    "www.netfilter.org"
+                ],
+                "pattern": "nftables-(\\d+\\.\\d+\\.\\d+)\\.tar\\.xz",
+                "type": "directory-listing",
+                "url": "https://www.netfilter.org/pub/nftables/"
+            },
+            "license": "GPL-2.0-only",
+            "name_template": "nftables-{version}",
+            "record_prefix": "nftables-",
+            "source_type": "archive",
+            "upstream": "https://www.netfilter.org/projects/nftables/"
+        },
+        {
+            "archive_template": "jool-{version}.tar.gz",
+            "archive_url_template": "https://github.com/NICMx/Jool/releases/download/v{version}/jool-{version}.tar.gz",
+            "component": "jool",
+            "discovery": {
+                "allowed_hosts": [
+                    "api.github.com"
+                ],
+                "pattern": "^v(4\\.1\\.\\d+)$",
+                "type": "github-latest-release",
+                "url": "https://api.github.com/repos/NICMx/Jool/releases/latest"
+            },
+            "license": "GPL-2.0-only",
+            "name_template": "jool-{version}",
+            "record_prefix": "jool-",
+            "source_type": "archive",
+            "upstream": "https://github.com/NICMx/Jool",
+            "version_series": "4.1"
+        },
+        {
+            "archive_template": "openwrt-toolchain-{version}-x86-64_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+            "archive_url_template": "https://downloads.openwrt.org/releases/{version}/targets/x86/64/openwrt-toolchain-{version}-x86-64_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+            "component": "openwrt-x86-64-toolchain",
+            "discovery": {
+                "allowed_hosts": [
+                    "downloads.openwrt.org"
+                ],
+                "pattern": "href=\"(25\\.12\\.\\d+)/\"",
+                "type": "directory-listing",
+                "url": "https://downloads.openwrt.org/releases/"
+            },
+            "license": "NOASSERTION",
+            "name_template": "openwrt-{version}-x86-64-toolchain",
+            "note": "Archive filename embeds the GCC version; verify the exact filename, build revision, sha256sums and signature during local verification before locking.",
+            "record_prefix": "openwrt-",
+            "record_suffix": "-x86-64-toolchain",
+            "source_type": "archive",
+            "upstream": "https://downloads.openwrt.org/releases/",
+            "version_series": "25.12"
+        },
+        {
+            "archive_template": "openwrt-toolchain-{version}-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+            "archive_url_template": "https://downloads.openwrt.org/releases/{version}/targets/ramips/mt7621/openwrt-toolchain-{version}-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+            "component": "openwrt-ramips-mt7621-toolchain",
+            "discovery": {
+                "allowed_hosts": [
+                    "downloads.openwrt.org"
+                ],
+                "pattern": "href=\"(25\\.12\\.\\d+)/\"",
+                "type": "directory-listing",
+                "url": "https://downloads.openwrt.org/releases/"
+            },
+            "license": "NOASSERTION",
+            "name_template": "openwrt-{version}-ramips-mt7621-toolchain",
+            "note": "Archive filename embeds the GCC version; verify the exact filename, build revision, sha256sums and signature during local verification before locking.",
+            "record_prefix": "openwrt-",
+            "record_suffix": "-ramips-mt7621-toolchain",
+            "source_type": "archive",
+            "upstream": "https://downloads.openwrt.org/releases/",
+            "version_series": "25.12"
+        }
+    ],
+    "schema": "systemwrt-bot-components/v1"
+}
