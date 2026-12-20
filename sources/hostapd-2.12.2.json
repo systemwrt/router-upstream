@@ -1,6 +1,6 @@
 {
   "name": "hostapd-2.12.2",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://w1.fi/hostapd/",
   "source_type": "archive",
   "revision": "2.12.2",

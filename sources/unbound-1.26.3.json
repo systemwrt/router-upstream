@@ -1,6 +1,6 @@
 {
   "name": "unbound-1.26.3",
-  "status": "pending-verification",
+  "status": "locked",
   "upstream": "https://nlnetlabs.nl/projects/unbound/",
   "source_type": "archive",
   "revision": "1.26.3",
