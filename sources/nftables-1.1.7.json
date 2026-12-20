@@ -1,0 +1,25 @@
+{
+  "name": "nftables-1.1.7",
+  "status": "pending-verification",
+  "upstream": "https://www.netfilter.org/projects/nftables/",
+  "source_type": "archive",
+  "revision": "1.1.7",
+  "archive": "nftables-1.1.7.tar.xz",
+  "sha256": "a6fbf060d8d4fff001517a2b94f356bb4366bfbf0ba366366f9d27cc38caa58f",
+  "license": "GPL-2.0-only",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://www.netfilter.org/pub/nftables/nftables-1.1.7.tar.xz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://www.netfilter.org/pub/nftables/nftables-1.1.7.tar.xz.sig",
+      "Detached OpenPGP signature verified: good signature from Netfilter Core Team <coreteam@netfilter.org>, fingerprint 8C5F7146A1757A65E2422A94D70D1A666ACF2B21 (key via keyserver.ubuntu.com)"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over archive",
+      "signer": "8C5F7146A1757A65E2422A94D70D1A666ACF2B21"
+    }
+  }
+}

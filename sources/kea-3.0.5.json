@@ -1,0 +1,26 @@
+{
+  "name": "kea-3.0.5",
+  "status": "pending-verification",
+  "upstream": "https://www.isc.org/kea/",
+  "source_type": "archive",
+  "revision": "3.0.5",
+  "archive": "kea-3.0.5.tar.xz",
+  "sha256": "03ac2443f75b56c8c58144e2929230ce430cf7a2f85f0e2c056fb14933feb5eb",
+  "license": "MPL-2.0",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://downloads.isc.org/isc/kea/3.0.5/kea-3.0.5.tar.xz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://downloads.isc.org/isc/kea/3.0.5/kea-3.0.5.tar.xz.asc",
+      "Kea 3.0.x is the LTS series (EOL Jun 2028); chosen over current stable 3.2.1 for support lifetime",
+      "Detached OpenPGP signature verified: good signature from Andrei Pavel (Code-Signing Key) <andrei@isc.org>, fingerprint DA6A3508E672A49DD382AFD95B8F4D91B88ED909 (key via keyserver.ubuntu.com)"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over archive",
+      "signer": "DA6A3508E672A49DD382AFD95B8F4D91B88ED909"
+    }
+  }
+}

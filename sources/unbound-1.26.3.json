@@ -1,0 +1,27 @@
+{
+  "name": "unbound-1.26.3",
+  "status": "pending-verification",
+  "upstream": "https://nlnetlabs.nl/projects/unbound/",
+  "source_type": "archive",
+  "revision": "1.26.3",
+  "archive": "unbound-1.26.3.tar.gz",
+  "sha256": "9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04",
+  "license": "BSD-3-Clause",
+  "retrieved_at": "2026-12-20T12:42:46+09:00",
+  "provenance": {
+    "archive_url": "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz.asc",
+      "https://nlnetlabs.nl/signing-keys",
+      "SHA-256 of retrieved archive matches the value published by NLnet Labs for unbound-1.26.3.tar.gz",
+      "Detached OpenPGP signature verified: good signature from NLnet Labs releases signing key G2 <releases@nlnetlabs.nl>, fingerprint 231018690C4D903EF419146AA144323DEAACDF45 (key from https://nlnetlabs.nl/downloads/keys/releases-g2.asc)"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over archive",
+      "signer": "231018690C4D903EF419146AA144323DEAACDF45"
+    }
+  }
+}
