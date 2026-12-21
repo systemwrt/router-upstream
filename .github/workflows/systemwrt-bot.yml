@@ -1,6 +1,8 @@
 name: systemwrt-bot upstream detection
 
 on:
+  schedule:
+    - cron: "0 0 * * 1"
   workflow_dispatch:
     inputs:
       component:
@@ -24,7 +26,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: systemwrt-bot-${{ inputs.component }}
+  group: systemwrt-bot-${{ inputs.component || 'all' }}
   cancel-in-progress: false
 
 jobs:
@@ -35,7 +37,7 @@ jobs:
       - name: Detect upstream updates (read-only, no App key)
         run: >-
           python3 bot/detect.py
-          --component "${{ inputs.component }}"
+          --component "${{ inputs.component || 'all' }}"
           --base-commit "${{ github.sha }}"
           --out "${{ runner.temp }}/proposal"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
