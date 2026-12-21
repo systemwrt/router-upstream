@@ -1,0 +1,29 @@
+{
+  "name": "linux-6.12.123",
+  "status": "locked",
+  "upstream": "https://www.kernel.org/pub/linux/kernel/v6.x/",
+  "source_type": "archive",
+  "revision": "6.12.123",
+  "archive": "linux-6.12.123.tar.xz",
+  "sha256": "392e4f76ff9c70efabf4dc6d35ed340934b8b8c58e1c02fe8e19c53d842d37d5",
+  "license": "GPL-2.0-only WITH Linux-syscall-note",
+  "retrieved_at": "2026-12-21T11:43:50+09:00",
+  "provenance": {
+    "archive_url": "https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc",
+      "https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.sign",
+      "https://www.kernel.org/signature.html",
+      "SHA-256 of retrieved archive matches sha256sums.asc entry for linux-6.12.123.tar.xz",
+      "Detached OpenPGP signature over uncompressed tar verified with Greg Kroah-Hartman key obtained via kernel.org Web Key Directory; fingerprint 647F28654894E3BD457199BE38DBBDC86092693E matches kernel.org signature page",
+      "Candidate proposed by systemwrt-bot in router-upstream#18; locally verified 2026-12-21"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over uncompressed tar",
+      "signer": "647F28654894E3BD457199BE38DBBDC86092693E"
+    }
+  }
+}
