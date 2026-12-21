@@ -1,0 +1,25 @@
+{
+  "name": "openwrt-25.12.7-ramips-mt7621-toolchain",
+  "status": "pending-verification",
+  "upstream": "https://downloads.openwrt.org/releases/",
+  "source_type": "archive",
+  "revision": "25.12.7",
+  "archive": "openwrt-toolchain-25.12.7-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+  "sha256": "unset",
+  "license": "NOASSERTION",
+  "retrieved_at": "2026-12-21T02:13:07Z",
+  "provenance": {
+    "archive_url": "https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/openwrt-toolchain-25.12.7-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+    "retrieved_by": "systemwrt-bot[bot]",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://downloads.openwrt.org/releases/",
+      "Detected by systemwrt-bot from canonical upstream metadata; archive not yet retrieved, SHA-256 not yet measured, signature not yet verified.",
+      "Archive filename embeds the GCC version; verify the exact filename, build revision, sha256sums and signature during local verification before locking."
+    ],
+    "signature": {
+      "status": "not-verified",
+      "type": "not yet verified"
+    }
+  }
+}
