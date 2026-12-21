@@ -1,0 +1,24 @@
+{
+  "name": "linux-6.12.123",
+  "status": "pending-verification",
+  "upstream": "https://www.kernel.org/pub/linux/kernel/v6.x/",
+  "source_type": "archive",
+  "revision": "6.12.123",
+  "archive": "linux-6.12.123.tar.xz",
+  "sha256": "unset",
+  "license": "GPL-2.0-only WITH Linux-syscall-note",
+  "retrieved_at": "2026-12-21T02:13:07Z",
+  "provenance": {
+    "archive_url": "https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
+    "retrieved_by": "systemwrt-bot[bot]",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://www.kernel.org/pub/linux/kernel/v6.x/",
+      "Detected by systemwrt-bot from canonical upstream metadata; archive not yet retrieved, SHA-256 not yet measured, signature not yet verified."
+    ],
+    "signature": {
+      "status": "not-verified",
+      "type": "not yet verified"
+    }
+  }
+}
