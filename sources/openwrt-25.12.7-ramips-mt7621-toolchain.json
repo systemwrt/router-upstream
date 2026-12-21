@@ -1,0 +1,28 @@
+{
+  "name": "openwrt-25.12.7-ramips-mt7621-toolchain",
+  "status": "locked",
+  "upstream": "https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/",
+  "source_type": "archive",
+  "revision": "25.12.7-r33553-be3d18fc70",
+  "archive": "openwrt-toolchain-25.12.7-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+  "sha256": "dcedd8bae6d73a4ae46530097cb97789a711a1b598473545c2fbb7521301a0e7",
+  "license": "NOASSERTION",
+  "retrieved_at": "2026-12-21T11:43:50+09:00",
+  "provenance": {
+    "archive_url": "https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/openwrt-toolchain-25.12.7-ramips-mt7621_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/sha256sums",
+      "https://downloads.openwrt.org/releases/25.12.7/targets/ramips/mt7621/sha256sums.asc",
+      "OpenWrt 25.12.7 build metadata: target=ramips/mt7621; version=r33553-be3d18fc70",
+      "SHA-256 of retrieved archive matches signed sha256sums entry; sha256sums.asc verified with OpenWrt Build System key 8A8BC12F46B836C0F9CDB36F1D53D1877742E911",
+      "Candidate proposed by systemwrt-bot in router-upstream#20; locally verified 2026-12-21"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over sha256sums",
+      "signer": "8A8BC12F46B836C0F9CDB36F1D53D1877742E911"
+    }
+  }
+}
