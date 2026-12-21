@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: ${{ github.repository_owner }}/routerctl
-          ref: c57256536a845511002423c0601f845c1724343d
+          ref: dc8ef9b205ffa40629042953153509fb05872e8f
           path: routerctl
           fetch-depth: 1
 
