@@ -1,0 +1,28 @@
+{
+  "name": "openwrt-25.12.7-x86-64-toolchain",
+  "status": "locked",
+  "upstream": "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/",
+  "source_type": "archive",
+  "revision": "25.12.7-r33553-be3d18fc70",
+  "archive": "openwrt-toolchain-25.12.7-x86-64_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+  "sha256": "08b60eb657e9f83fcfa610a40a8c8c68fce68390d659a3d65443c5fcba502098",
+  "license": "NOASSERTION",
+  "retrieved_at": "2026-12-21T11:43:50+09:00",
+  "provenance": {
+    "archive_url": "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/openwrt-toolchain-25.12.7-x86-64_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+    "retrieved_by": "muse-automation",
+    "retrieval_method": "automation",
+    "evidence": [
+      "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/sha256sums",
+      "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/sha256sums.asc",
+      "OpenWrt 25.12.7 build metadata: target=x86/64; version=r33553-be3d18fc70; arch_packages=x86_64",
+      "SHA-256 of retrieved archive matches signed sha256sums entry; sha256sums.asc verified with OpenWrt Build System key 8A8BC12F46B836C0F9CDB36F1D53D1877742E911",
+      "Candidate proposed by systemwrt-bot in router-upstream#19; locally verified 2026-12-21"
+    ],
+    "signature": {
+      "status": "verified",
+      "type": "OpenPGP detached signature over sha256sums",
+      "signer": "8A8BC12F46B836C0F9CDB36F1D53D1877742E911"
+    }
+  }
+}
